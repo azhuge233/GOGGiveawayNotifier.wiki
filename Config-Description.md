@@ -15,5 +15,3 @@
   - Normally you will find result like `{"message":"Already claimed"}`, if the `message` is `Unauthorized` it means you're not logged in.
 - Select `claim` entry under Network tab, copy all the content found in the cookie header.
 - Paste it in config file.
-
-Again, auto claim is not fully developed (and tested), the cookie may expired frequenly.
