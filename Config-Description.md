@@ -41,7 +41,7 @@ An alternative way to send notifications to QQ, since go-cqhttp is coming to an 
 |  RedToken   |  string   |     Empty as in `""`      | Red server authorization token.                             |
 |  ToQQID   | string | Empty as in `""` | Receiver's QQ ID.                                            |
 
-**Both go-cqhttp and Red Protocol uses the same `ToQQID`, that said:**
+**Both go-cqhttp and Red Protocol uses the same `ToQQID`, that means:**
 - `ToQQID` should always be set when one of them is enabled.
 - If both of them are enabled, notifications will be sent to the same `ToQQID`.
 
