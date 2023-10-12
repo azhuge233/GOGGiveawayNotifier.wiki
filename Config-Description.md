@@ -45,7 +45,6 @@ An alternative way to send notifications to QQ, since go-cqhttp is coming to an 
 - `ToQQID` should always be set when one of them is enabled.
 - If both of them are enabled, notifications will be sent to the same `ToQQID`.
 
-
 ## PushPlus
 
 **Before enabling PushPlus notify function, sign up [PushPlus](http://pushplus.plus/) to get a token first.**
